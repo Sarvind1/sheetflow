@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+pillow
+pydantic
+pydantic-settings
+openpyxl
+python-multipart
+aiofiles
+
+# Note: xlwings and pywin32 are Windows-only and require Microsoft Excel
+# For macOS development, openpyxl is used as an alternative
+# Full Excel automation features require Windows environment
